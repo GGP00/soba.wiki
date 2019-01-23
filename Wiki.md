@@ -1,0 +1,21 @@
+# DEVELOPMENT OF A REINFORCEMENT LEARNING MODULE BASED ON Q-LEARNING OF A MULTI-AGENT SYSTEM FOR EMERGENCY  EVACUATION SIMULATION (both dynamic and static fire approaches):
+
+video...
+link...
+
+## Used frameworks (ABSS):
+
+### SEBA framework:
+
+[http://soba.readthedocs.io/en/latest/projects/seba/index.html](http://soba.readthedocs.io/en/latest/projects/seba/index.html)
+
+### SOBA framework:
+
+[http://soba.readthedocs.io/en/latest/sobaoverview.html](http://soba.readthedocs.io/en/latest/sobaoverview.html)
+
+## Used Q-Learning implementation: 
+
+[https://github.com/GGP00/Q-Learning-maze-construction-E-greedy-approach-](https://github.com/GGP00/Q-Learning-maze-construction-E-greedy-approach-)
+
+
+
