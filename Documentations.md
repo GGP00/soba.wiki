@@ -17,7 +17,7 @@ link...
 
 [https://github.com/GGP00/Q-Learning-maze-construction-E-greedy-approach-](https://github.com/GGP00/Q-Learning-maze-construction-E-greedy-approach-)
 
-## Sneak peek of the algorithm convergence
+## Sneak peek of the algorithm convergence process:
 ![](https://github.com/GGP00/img/blob/master/Q-Learning.png)
 
 
