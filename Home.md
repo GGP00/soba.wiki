@@ -1,7 +1,7 @@
 # FORK: DEVELOPMENT OF A REINFORCEMENT LEARNING MODULE BASED ON Q-LEARNING OF A MULTI-AGENT SYSTEM FOR EMERGENCY  EVACUATION SIMULATION (both dynamic and static fire approaches):
 
-video...
-link...
+[![VIDEO](https://github.com/GGP00/img/blob/master/videosym.png)](https://www.youtube.com/watch?v=oEJvFuf9JaQ)
+
 
 ## Used frameworks (ABSS):
 
