@@ -1,4 +1,4 @@
-# FORK: DEVELOPMENT OF A REINFORCEMENT LEARNING MODULE BASED ON Q-LEARNING OF A MULTI-AGENT SYSTEM FOR EMERGENCY  EVACUATION SIMULATION (both dynamic and static fire approaches):
+# DEVELOPMENT OF A REINFORCEMENT LEARNING MODULE BASED ON Q-LEARNING OF A MULTI-AGENT SYSTEM FOR EMERGENCY  EVACUATION SIMULATION (both dynamic and static fire approaches):
 
 # [Paper](http://www.gsi.dit.upm.es/es/investigacion/publicaciones?view=member&id=217&task=show)
 
